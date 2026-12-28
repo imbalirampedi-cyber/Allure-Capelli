@@ -1,0 +1,10 @@
+# OS & Office temp files
+.DS_Store
+Thumbs.db
+~$*
+*.log
+*.zip
+
+# Environment / credential notes
+.env
+links.txt
